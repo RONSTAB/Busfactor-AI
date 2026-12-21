@@ -1,0 +1,11 @@
+{
+  "name": "busfactor-ai",
+  "version": "1.0.0",
+  "description": "BusFactor AI - Single-point-of-failure detector for Jira teams (Atlassian Codegeist 2026)",
+  "main": "src/index.js",
+  "private": true,
+  "dependencies": {
+    "@forge/api": "^5.1.0",
+    "@forge/resolver": "^1.6.0"
+  }
+}
